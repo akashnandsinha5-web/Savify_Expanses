@@ -23,7 +23,7 @@ export default defineConfig({
     user,
     password,
     database: sqlDbName,
-    ssl: false,
+    ssl: { rejectUnauthorized: true },
   },
   verbose: true,
 });
